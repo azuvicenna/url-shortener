@@ -1,0 +1,19 @@
+# File Sampah Python
+__pycache__/
+*.pyc
+
+# Virtual Environment 
+venv/
+env/
+.venv/
+poetry.lock
+
+# Environment Variables
+.env
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Docker 
+postgres_data/
