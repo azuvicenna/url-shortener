@@ -135,6 +135,7 @@ fastapi-url-shortener/
 ├── .gitignore               # Daftar file/folder yang diabaikan oleh Git
 ├── alembic.ini              # Konfigurasi koneksi database untuk Alembic
 ├── docker-compose.yml       # Konfigurasi container PostgreSQL
+├── pyproject.toml           # Config project, list library, & scripts
 ├── README.md                # Dokumentasi cara menjalankan proyek
 └── requirements.txt         # Daftar library Python yang dibutuhkan
 ```
